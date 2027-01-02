@@ -1,0 +1,14 @@
+{
+  "commands": {
+    "test": "python3 -m unittest discover -s tests -t ."
+  },
+  "models": {
+    "strong": "opus",
+    "standard": "sonnet"
+  },
+  "limits": {
+    "max_changed_lines": 400
+  },
+  "pr": true,
+  "env": []
+}
